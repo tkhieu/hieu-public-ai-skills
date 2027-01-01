@@ -1,0 +1,9 @@
+{
+  "name": "server-auto-upgrade",
+  "version": "1.6.0",
+  "description": "Installs and verifies unattended-upgrades (Ubuntu/Debian/Raspberry Pi OS) or dnf5-automatic (Fedora) over plain SSH, idempotently, and can configure a Resend mail relay and/or Telegram notifications so its reports actually get delivered.",
+  "author": {
+    "name": "Hieu Tran"
+  },
+  "license": "MIT"
+}
