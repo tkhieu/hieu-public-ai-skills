@@ -1,0 +1,32 @@
+{
+  "name": "hieu-public-ai-skills",
+  "interface": {
+    "displayName": "Hieu Public AI Skills"
+  },
+  "plugins": [
+    {
+      "name": "book",
+      "source": {"source": "local", "path": "./plugins/book"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Productivity"
+    },
+    {
+      "name": "paper",
+      "source": {"source": "local", "path": "./plugins/paper"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Productivity"
+    },
+    {
+      "name": "isolate-env",
+      "source": {"source": "local", "path": "./plugins/isolate-env"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Developer Tools"
+    },
+    {
+      "name": "server-auto-upgrade",
+      "source": {"source": "local", "path": "./plugins/server-auto-upgrade"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Developer Tools"
+    }
+  ]
+}
