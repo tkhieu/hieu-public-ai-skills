@@ -1,0 +1,6 @@
+No new upgrades available.
+
+Updating and loading repositories:
+Repositories loaded.
+
+Resolved transaction:

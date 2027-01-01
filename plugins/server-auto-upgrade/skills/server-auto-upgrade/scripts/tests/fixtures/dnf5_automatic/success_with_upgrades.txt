@@ -1,0 +1,114 @@
+16 new upgrades have been installed.
+
+Updating and loading repositories:
+Repositories loaded.
+
+Resolved transaction:
+Package                                        Arch   Version          Repository                            Size
+Upgrading:
+ elfutils-default-yama-scope                   noarch 0.195-1.fc42     updates                            1.8 KiB
+   replacing elfutils-default-yama-scope       noarch 0.194-1.fc42     4d50ae1e19014c5b9629dfcf8915b996   1.8 KiB
+ elfutils-libelf                               x86_64 0.195-1.fc42     updates                            1.2 MiB
+   replacing elfutils-libelf                   x86_64 0.194-1.fc42     4d50ae1e19014c5b9629dfcf8915b996   1.1 MiB
+ elfutils-libs                                 x86_64 0.195-1.fc42     updates                          687.5 KiB
+   replacing elfutils-libs                     x86_64 0.194-1.fc42     4d50ae1e19014c5b9629dfcf8915b996 687.4 KiB
+ fedora-release-common                         noarch 42-31            updates                           20.2 KiB
+   replacing fedora-release-common             noarch 42-30            4d50ae1e19014c5b9629dfcf8915b996  20.2 KiB
+ fedora-release-container                      noarch 42-31            updates                            0.0   B
+   replacing fedora-release-container          noarch 42-30            4d50ae1e19014c5b9629dfcf8915b996   0.0   B
+ fedora-release-identity-container             noarch 42-31            updates                            1.4 KiB
+   replacing fedora-release-identity-container noarch 42-30            4d50ae1e19014c5b9629dfcf8915b996   1.4 KiB
+ glibc                                         x86_64 2.41-18.fc42     updates                            6.6 MiB
+   replacing glibc                             x86_64 2.41-16.fc42     4d50ae1e19014c5b9629dfcf8915b996   6.6 MiB
+ glibc-common                                  x86_64 2.41-18.fc42     updates                            1.0 MiB
+   replacing glibc-common                      x86_64 2.41-16.fc42     4d50ae1e19014c5b9629dfcf8915b996   1.0 MiB
+ glibc-minimal-langpack                        x86_64 2.41-18.fc42     updates                            0.0   B
+   replacing glibc-minimal-langpack            x86_64 2.41-16.fc42     4d50ae1e19014c5b9629dfcf8915b996   0.0   B
+ krb5-libs                                     x86_64 1.21.3-7.fc42    updates                            2.3 MiB
+   replacing krb5-libs                         x86_64 1.21.3-6.fc42    4d50ae1e19014c5b9629dfcf8915b996   2.3 MiB
+ libsolv                                       x86_64 0.7.37-2.fc42    updates                          979.9 KiB
+   replacing libsolv                           x86_64 0.7.36-2.fc42    4d50ae1e19014c5b9629dfcf8915b996 979.6 KiB
+ openssl-libs                                  x86_64 1:3.2.6-4.fc42   updates                            7.8 MiB
+   replacing openssl-libs                      x86_64 1:3.2.6-3.fc42   4d50ae1e19014c5b9629dfcf8915b996   7.8 MiB
+ rpm-sequoia                                   x86_64 1.10.2-2.fc42    updates                            2.4 MiB
+   replacing rpm-sequoia                       x86_64 1.10.1-1.fc42    4d50ae1e19014c5b9629dfcf8915b996   2.4 MiB
+ tzdata                                        noarch 2026b-1.fc42     updates                            1.6 MiB
+   replacing tzdata                            noarch 2025c-1.fc42     4d50ae1e19014c5b9629dfcf8915b996   1.6 MiB
+ vim-data                                      noarch 2:9.2.390-1.fc42 updates                           10.2 KiB
+   replacing vim-data                          noarch 2:9.2.280-1.fc42 4d50ae1e19014c5b9629dfcf8915b996  10.2 KiB
+ vim-minimal                                   x86_64 2:9.2.390-1.fc42 updates                            1.7 MiB
+   replacing vim-minimal                       x86_64 2:9.2.280-1.fc42 4d50ae1e19014c5b9629dfcf8915b996   1.7 MiB
+
+Transaction Summary:
+ Upgrading:         16 packages
+ Replacing:         16 packages
+
+Downloading packages:
+  Downloaded: elfutils-default-yama-scope-0:0.195-1.fc42.noarch
+  Downloaded: fedora-release-common-0:42-31.noarch
+  Downloaded: fedora-release-container-0:42-31.noarch
+  Downloaded: elfutils-libelf-0:0.195-1.fc42.x86_64
+  Downloaded: elfutils-libs-0:0.195-1.fc42.x86_64
+  Downloaded: fedora-release-identity-container-0:42-31.noarch
+  Downloaded: glibc-minimal-langpack-0:2.41-18.fc42.x86_64
+  Downloaded: glibc-common-0:2.41-18.fc42.x86_64
+  Downloaded: glibc-0:2.41-18.fc42.x86_64
+  Downloaded: krb5-libs-0:1.21.3-7.fc42.x86_64
+  Downloaded: libsolv-0:0.7.37-2.fc42.x86_64
+  Downloaded: openssl-libs-1:3.2.6-4.fc42.x86_64
+  Downloaded: rpm-sequoia-0:1.10.2-2.fc42.x86_64
+  Downloaded: vim-data-2:9.2.390-1.fc42.noarch
+  Downloaded: tzdata-0:2026b-1.fc42.noarch
+  Downloaded: vim-minimal-2:9.2.390-1.fc42.x86_64
+Packages downloaded.
+Running transaction:
+  Prepare transaction
+  Upgrading glibc-common-0:2.41-18.fc42.x86_64
+  Running %triggerin scriptlet: filesystem-0:3.18-47.fc42.x86_64
+  Stop %triggerin scriptlet: filesystem-0:3.18-47.fc42.x86_64
+  Upgrading glibc-minimal-langpack-0:2.41-18.fc42.x86_64
+  Running %pre scriptlet: glibc-0:2.41-18.fc42.x86_64
+  Stop %pre scriptlet: glibc-0:2.41-18.fc42.x86_64
+  Upgrading glibc-0:2.41-18.fc42.x86_64
+  Running %triggerin scriptlet: filesystem-0:3.18-47.fc42.x86_64
+  Stop %triggerin scriptlet: filesystem-0:3.18-47.fc42.x86_64
+  Running %post scriptlet: glibc-0:2.41-18.fc42.x86_64
+  Stop %post scriptlet: glibc-0:2.41-18.fc42.x86_64
+  Upgrading openssl-libs-1:3.2.6-4.fc42.x86_64
+  Upgrading elfutils-libelf-0:0.195-1.fc42.x86_64
+  Upgrading vim-data-2:9.2.390-1.fc42.noarch
+  Upgrading fedora-release-identity-container-0:42-31.noarch
+  Upgrading fedora-release-container-0:42-31.noarch
+  Upgrading fedora-release-common-0:42-31.noarch
+  Upgrading elfutils-default-yama-scope-0:0.195-1.fc42.noarch
+  Running %post scriptlet: elfutils-default-yama-scope-0:0.195-1.fc42.noarch
+  Stop %post scriptlet: elfutils-default-yama-scope-0:0.195-1.fc42.noarch
+  Upgrading elfutils-libs-0:0.195-1.fc42.x86_64
+  Upgrading vim-minimal-2:9.2.390-1.fc42.x86_64
+  Running %triggerin scriptlet: filesystem-0:3.18-47.fc42.x86_64
+  Stop %triggerin scriptlet: filesystem-0:3.18-47.fc42.x86_64
+  Upgrading krb5-libs-0:1.21.3-7.fc42.x86_64
+  Upgrading rpm-sequoia-0:1.10.2-2.fc42.x86_64
+  Upgrading libsolv-0:0.7.37-2.fc42.x86_64
+  Upgrading tzdata-0:2026b-1.fc42.noarch
+  Cleanup krb5-libs-0:1.21.3-6.fc42.x86_64
+  Cleanup elfutils-libs-0:0.194-1.fc42.x86_64
+  Cleanup fedora-release-common-0:42-30.noarch
+  Cleanup rpm-sequoia-0:1.10.1-1.fc42.x86_64
+  Cleanup openssl-libs-1:3.2.6-3.fc42.x86_64
+  Cleanup vim-minimal-2:9.2.280-1.fc42.x86_64
+  Cleanup libsolv-0:0.7.36-2.fc42.x86_64
+  Cleanup vim-data-2:9.2.280-1.fc42.noarch
+  Cleanup fedora-release-identity-container-0:42-30.noarch
+  Cleanup fedora-release-container-0:42-30.noarch
+  Cleanup elfutils-default-yama-scope-0:0.194-1.fc42.noarch
+  Cleanup tzdata-0:2025c-1.fc42.noarch
+  Cleanup elfutils-libelf-0:0.194-1.fc42.x86_64
+  Cleanup glibc-0:2.41-16.fc42.x86_64
+  Cleanup glibc-minimal-langpack-0:2.41-16.fc42.x86_64
+  Cleanup glibc-common-0:2.41-16.fc42.x86_64
+  Running %triggerpostun scriptlet: glibc-common-0:2.41-18.fc42.x86_64
+  Stop %triggerpostun scriptlet: glibc-common-0:2.41-18.fc42.x86_64
+  Running %triggerin scriptlet: glibc-common-0:2.41-18.fc42.x86_64
+  Stop %triggerin scriptlet: glibc-common-0:2.41-18.fc42.x86_64
+Transaction finished.

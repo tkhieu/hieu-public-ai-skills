@@ -1,0 +1,8 @@
+# data/ holds login tokens and history; work/ holds whatever you are testing.
+# .env holds the generated web-link password. None of this belongs in git.
+# .env.* also covers the short-lived temporary file an .env edit writes before
+# renaming it over .env -- it holds the same password while it exists.
+/data/
+/work/
+.env
+.env.*

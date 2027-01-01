@@ -1,0 +1,76 @@
+{
+  "name": "hieu-public-ai-skills",
+  "owner": {
+    "name": "Hieu Tran"
+  },
+  "metadata": {
+    "description": "Public AI coding skills maintained by Hieu Tran.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "book",
+      "source": "./plugins/book",
+      "description": "Read and explain ebooks chapter by chapter with Obsidian notes.",
+      "version": "1.0.0",
+      "author": {"name": "Hieu Tran"},
+      "keywords": ["books", "pdf", "epub", "obsidian"],
+      "category": "productivity"
+    },
+    {
+      "name": "paper",
+      "source": "./plugins/paper",
+      "description": "Read, explain and learn scientific papers (arXiv) with figures, quizzes and an Obsidian knowledge tree.",
+      "version": "1.1.0",
+      "author": {"name": "Hieu Tran"},
+      "keywords": ["arxiv", "papers", "research", "obsidian"],
+      "category": "productivity"
+    },
+    {
+      "name": "server-auto-upgrade",
+      "source": "./plugins/server-auto-upgrade",
+      "description": "Installs and verifies unattended-upgrades (Ubuntu/Debian/Raspberry Pi OS) or dnf5-automatic (Fedora) over plain SSH, idempotently, and can configure a Resend mail relay and/or Telegram notifications so its reports actually get delivered.",
+      "version": "1.6.0",
+      "author": {
+        "name": "Hieu Tran"
+      },
+      "keywords": [
+        "ubuntu",
+        "debian",
+        "raspberry-pi-os",
+        "fedora",
+        "unattended-upgrades",
+        "dnf5-automatic",
+        "ssh",
+        "security-updates",
+        "apt",
+        "dnf",
+        "msmtp",
+        "resend",
+        "telegram"
+      ],
+      "category": "developer-tools"
+    },
+    {
+      "name": "isolate-env",
+      "source": "./plugins/isolate-env",
+      "description": "Creates an isolated Docker environment with Claude Code, Codex, the Antigravity CLI and Herdr to try out skills for days, without touching your main machine.",
+      "version": "1.3.0",
+      "author": {
+        "name": "Hieu Tran"
+      },
+      "keywords": [
+        "docker",
+        "sandbox",
+        "isolation",
+        "tmux",
+        "herdr",
+        "ttyd",
+        "claude-code",
+        "codex",
+        "antigravity"
+      ],
+      "category": "developer-tools"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "book",
+  "version": "1.0.0",
+  "description": "Read and explain ebooks chapter by chapter with Obsidian notes.",
+  "author": {
+    "name": "Hieu Tran"
+  },
+  "license": "MIT"
+}

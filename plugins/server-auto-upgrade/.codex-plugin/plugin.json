@@ -1,0 +1,27 @@
+{
+  "name": "server-auto-upgrade",
+  "version": "1.6.0",
+  "description": "Installs and verifies unattended-upgrades (Ubuntu/Debian/Raspberry Pi OS) or dnf5-automatic (Fedora) over plain SSH, idempotently, and can configure a Resend mail relay and/or Telegram notifications so its reports actually get delivered.",
+  "author": {
+    "name": "Hieu Tran"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Server Auto Upgrade",
+    "shortDescription": "Configure unattended-upgrades or dnf5-automatic on Ubuntu, Debian, Raspberry Pi OS or Fedora servers over SSH.",
+    "longDescription": "Checks, installs, verifies and rolls back unattended-upgrades on an Ubuntu 22.04/24.04/26.04, Debian 12/13 or Raspberry Pi OS (32-bit or 64-bit) bookworm/trixie server, or dnf5-automatic on a Fedora 42/43/44 server, reachable over plain SSH with key or agent authentication. Writes only plugin-owned config drop-ins (apt.conf.d, or /etc/dnf/automatic.conf on Fedora), never the stock unattended-upgrades/dnf5-automatic defaults, and backs up before every change. Can also configure a Resend mail relay (msmtp) and/or Telegram notifications, independently of each other, so upgrade reports actually get delivered.",
+    "developerName": "Hieu Tran",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Code"
+    ],
+    "defaultPrompt": [
+      "Check unattended-upgrades status on my-server.",
+      "Configure automatic security updates on my-server over SSH.",
+      "Configure dnf5-automatic on my-fedora-server over SSH.",
+      "Configure a Resend mail relay on my-server for unattended-upgrades reports.",
+      "Notify me on Telegram when my-server runs unattended-upgrades."
+    ]
+  }
+}

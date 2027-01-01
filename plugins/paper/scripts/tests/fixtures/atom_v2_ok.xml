@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <entry>
+    <id>http://arxiv.org/abs/2401.00002v2</id>
+    <updated>2024-01-20T00:00:00Z</updated>
+    <published>2024-01-10T00:00:00Z</published>
+    <title>A Withdrawn Synthetic Paper (earlier version)</title>
+    <summary>A synthetic abstract for the last good version before withdrawal.</summary>
+    <author><name>Cy Example</name></author>
+    <arxiv:primary_category xmlns:arxiv="http://arxiv.org/schemas/atom" term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <link href="http://arxiv.org/abs/2401.00002v2" rel="alternate" type="text/html"/>
+    <link title="pdf" href="http://arxiv.org/pdf/2401.00002v2" rel="related" type="application/pdf"/>
+  </entry>
+</feed>

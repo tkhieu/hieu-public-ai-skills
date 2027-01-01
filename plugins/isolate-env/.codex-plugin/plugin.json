@@ -1,0 +1,24 @@
+{
+  "name": "isolate-env",
+  "version": "1.3.0",
+  "description": "Creates an isolated Docker environment with Claude Code, Codex, the Antigravity CLI and Herdr to try out skills for days, without touching your main machine.",
+  "author": {
+    "name": "Hieu Tran"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Isolate Env",
+    "shortDescription": "Create an isolated Docker environment with Claude Code, Codex, the Antigravity CLI and Herdr.",
+    "longDescription": "Creates a folder with a fixed Dockerfile and docker-compose setup that boots a clean container with Claude Code, Codex, the Antigravity CLI, Herdr and tmux, so a skill or long-running agent task can run for days without touching the host machine or its logins. Only creates the environment; everyday control (stop/start/down/build) is plain docker compose, run by hand.",
+    "developerName": "Hieu Tran",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Code"
+    ],
+    "defaultPrompt": [
+      "Create an isolated Docker environment called seo-test to try out a new skill.",
+      "Set up an isolated environment with a web terminal link I can reach over Tailscale."
+    ]
+  }
+}
