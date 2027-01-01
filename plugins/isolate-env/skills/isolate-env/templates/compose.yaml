@@ -1,0 +1,23 @@
+name: isolate-env-{{NAME}}
+services:
+  box:
+    build:
+      context: .
+      args:
+        EXTRA_APT_PACKAGES: "${EXTRA_APT_PACKAGES:-}"
+    container_name: {{NAME}}
+    init: true
+    command: ["/usr/local/bin/isolate-env-entrypoint.sh"]
+    restart: unless-stopped
+    mem_limit: "${MEM_LIMIT:-4g}"
+    # Always published, whether or not the web link is on right now: Docker
+    # cannot add a published port to a running container, so the port is
+    # chosen and bound once, at creation, and the web link's own on/off
+    # state (docker exec <name> isolate-env-web on/off) never needs this
+    # container recreated. Nothing listens on the container side of it
+    # until the link is turned on.
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8501}:7681"
+    volumes:
+      - ./data/home:/home/node
+      - ./work:/work

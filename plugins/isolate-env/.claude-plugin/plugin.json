@@ -1,0 +1,9 @@
+{
+  "name": "isolate-env",
+  "version": "1.3.0",
+  "description": "Creates an isolated Docker environment with Claude Code, Codex, the Antigravity CLI and Herdr to try out skills for days, without touching your main machine.",
+  "author": {
+    "name": "Hieu Tran"
+  },
+  "license": "MIT"
+}

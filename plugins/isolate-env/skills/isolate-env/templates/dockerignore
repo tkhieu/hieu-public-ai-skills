@@ -1,0 +1,8 @@
+# Keep secrets and mounted content out of the build context entirely.
+# .env.* also covers the short-lived temporary file an .env edit writes before
+# renaming it over .env -- it holds the same password while it exists.
+/data/
+/work/
+.env
+.env.*
+.git/
