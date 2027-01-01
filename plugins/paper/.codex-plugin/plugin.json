@@ -1,0 +1,25 @@
+{
+  "name": "paper",
+  "version": "1.1.0",
+  "description": "Read, explain and learn scientific papers (arXiv) with figures, quizzes and an Obsidian knowledge tree.",
+  "author": {
+    "name": "Hieu Tran"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Paper",
+    "shortDescription": "Read, explain and learn arXiv papers with figures and a concept tree.",
+    "longDescription": "Fetches arXiv papers, extracts sections/figures/tables, explains them, builds a cross-paper Obsidian knowledge tree of atomic concepts, and generates quizzes.",
+    "developerName": "Hieu Tran",
+    "category": "Productivity",
+    "capabilities": [
+      "Research",
+      "Writing"
+    ],
+    "defaultPrompt": [
+      "Open arXiv paper 1706.03762 and summarize it.",
+      "Build the concept tree for the papers I've read."
+    ]
+  }
+}

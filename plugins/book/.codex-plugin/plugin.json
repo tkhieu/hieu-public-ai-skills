@@ -1,0 +1,25 @@
+{
+  "name": "book",
+  "version": "1.0.0",
+  "description": "Read and explain ebooks chapter by chapter with Obsidian notes.",
+  "author": {
+    "name": "Hieu Tran"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Book",
+    "shortDescription": "Read and explain PDF, EPUB, and MOBI books.",
+    "longDescription": "Opens ebooks, extracts chapters, searches passages, and helps create Obsidian reading notes.",
+    "developerName": "Hieu Tran",
+    "category": "Productivity",
+    "capabilities": [
+      "Research",
+      "Writing"
+    ],
+    "defaultPrompt": [
+      "Open this ebook and outline its chapters.",
+      "Explain chapter three with practical examples."
+    ]
+  }
+}
