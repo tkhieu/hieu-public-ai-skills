@@ -105,7 +105,7 @@ notes: [plugins/isolate-env/README.md](plugins/isolate-env/README.md).
 
 | Command | What it does |
 |---|---|
-| `scripts/isolate_env.py create <name> [--extra-apt-packages "..."] [--web] [--web-port N]` | Copies the fixed Dockerfile/Compose templates into `<name>/` under the current directory (or `--base-dir`/`$ISOLATE_ENV_BASE_DIR`), builds, starts, verifies `claude`, `codex`, `agy` (the Antigravity CLI), `herdr` and `tmux` run inside, and prints the one-command entry point. |
+| `python3 plugins/isolate-env/skills/isolate-env/scripts/isolate_env.py create <name> [--extra-apt-packages "..."] [--web] [--web-port N]` | Copies the fixed Dockerfile/Compose templates into `<name>/` under the current directory (or `--base-dir`/`$ISOLATE_ENV_BASE_DIR`), builds, starts, verifies `claude`, `codex`, `agy` (the Antigravity CLI), `herdr` and `tmux` run inside, and prints the one-command entry point. |
 
 Enter with `docker exec -it <name> herdr`, detach with Ctrl+B then Q, and run the same command
 to re-enter. tmux remains available with `docker exec -it <name> tmux new -A -s main`. Edit
@@ -119,15 +119,24 @@ fixed `node` user; on macOS any user works, and `create` checks file ownership o
 
 ## Validation and packaging
 
+Run these from the repository root. The `book` and `paper` tests need PDF and EPUB libraries, which
+[uv](https://docs.astral.sh/uv/) supplies here without installing them system-wide.
+
 ```bash
 claude plugin validate --strict .
-python3 -B -m unittest discover -s plugins/book/scripts/tests -v
-python3 -B -m unittest discover -s plugins/paper/scripts/tests -v
+uv run --no-project --with pypdf,pymupdf,pymupdf4llm,ebooklib,markdownify \
+  python -B -m unittest discover -s plugins/book/scripts/tests -v
+uv run --no-project --with pypdf,pymupdf,pymupdf4llm,ebooklib,markdownify \
+  python -B -m unittest discover -s plugins/paper/scripts/tests -v
 python3 -B -m unittest discover \
   -s plugins/server-auto-upgrade/skills/server-auto-upgrade/scripts/tests -v
 python3 -B -m unittest discover \
   -s plugins/isolate-env/skills/isolate-env/scripts/tests -v
 ```
+
+The Docker-based tests are skipped by default. One `server-auto-upgrade` test,
+`test_mail_report_only_on_error_reads_subject_not_body`, fails on a machine that has `msmtp`
+installed.
 
 ## License
 
